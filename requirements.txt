@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+yt-dlp
+sqlalchemy
+aiosqlite
+jinja2
+python-multipart
+requests
+websockets
